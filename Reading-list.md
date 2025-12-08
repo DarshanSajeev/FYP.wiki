@@ -24,7 +24,7 @@ https://app.dimensions.ai/details/publication/pub.1166332248?search_mode=content
 ###GPT-4 vs Bard in Addressing Common Ophthalmic Complaints
 https://app.dimensions.ai/details/publication/pub.1168322184?search_mode=content&search_text=chatbot%20triage&search_type=kws&search_field=full_search&order=relevance
 
-###Reduce the medical burden: An automatic medical triage system using text classification BERT based on Transformer structure
+### Reduce the medical burden: An automatic medical triage system using text classification BERT based on Transformer structure
 https://ieeexplore.ieee.org/document/9696145
 > Github of data in json
 > > https://github.com/LasseRegin/medical-question-answer-data/blob/master/ehealthforumQAs.json
