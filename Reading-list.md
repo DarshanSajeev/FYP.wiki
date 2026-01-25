@@ -41,3 +41,6 @@ https://huggingface.co/blog/leaderboard-medicalllm
 
 ### Waht is tokinization
 https://www.datacamp.com/blog/what-is-tokenization
+
+### How bert tokenises
+https://www.analyticsvidhya.com/blog/2021/09/an-explanatory-guide-to-bert-tokenizer/
