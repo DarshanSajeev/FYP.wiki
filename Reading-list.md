@@ -35,3 +35,6 @@ https://pmc.ncbi.nlm.nih.gov/articles/PMC11688176/
 
 ### Bert from HuggingFace
 https://huggingface.co/google-bert/bert-base-uncased
+
+### Comparing different AI models to each other
+https://huggingface.co/blog/leaderboard-medicalllm
