@@ -38,3 +38,6 @@ https://huggingface.co/google-bert/bert-base-uncased
 
 ### Comparing different AI models to each other
 https://huggingface.co/blog/leaderboard-medicalllm
+
+### Waht is tokinization
+https://www.datacamp.com/blog/what-is-tokenization
