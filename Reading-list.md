@@ -29,3 +29,6 @@ https://ieeexplore.ieee.org/document/9696145
 > Github of data in json
 > > https://github.com/LasseRegin/medical-question-answer-data/blob/master/ehealthforumQAs.json
 > 
+
+### Alleviating the medical strain: a triage method via cross-domain text classification
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11688176/
