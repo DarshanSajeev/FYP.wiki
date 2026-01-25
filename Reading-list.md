@@ -32,3 +32,6 @@ https://ieeexplore.ieee.org/document/9696145
 
 ### Alleviating the medical strain: a triage method via cross-domain text classification
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11688176/
+
+### Bert from HuggingFace
+https://huggingface.co/google-bert/bert-base-uncased
