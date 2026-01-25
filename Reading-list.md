@@ -39,8 +39,14 @@ https://huggingface.co/google-bert/bert-base-uncased
 ### Comparing different AI models to each other
 https://huggingface.co/blog/leaderboard-medicalllm
 
-### Waht is tokinization
+### What is tokenization
 https://www.datacamp.com/blog/what-is-tokenization
 
-### How bert tokenises
+### How BERT tokenization 
 https://www.analyticsvidhya.com/blog/2021/09/an-explanatory-guide-to-bert-tokenizer/
+
+### Tensors
+https://arxiv.org/abs/1711.10781
+
+### How to train Bert
+https://discuss.huggingface.co/t/i-want-to-build-a-pre-trained-bert-model-using-my-own-sentence-dataset-is-there-any-example-i-can-refer-to/164268/2
