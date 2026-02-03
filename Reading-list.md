@@ -50,3 +50,6 @@ https://arxiv.org/abs/1711.10781
 
 ### How to train Bert
 https://discuss.huggingface.co/t/i-want-to-build-a-pre-trained-bert-model-using-my-own-sentence-dataset-is-there-any-example-i-can-refer-to/164268/2
+
+### How to train BERT paper
+https://books.google.co.uk/books?hl=en&lr=&id=CvsWEAAAQBAJ&oi=fnd&pg=PP1&dq=how+to+train+BERT&ots=3HlCt4rf46&sig=MQHkWvXNGrfonME61YGRDftJ2AE&redir_esc=y#v=onepage&q=how%20to%20train%20BERT&f=false
