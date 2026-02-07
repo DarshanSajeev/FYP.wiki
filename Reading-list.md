@@ -53,3 +53,6 @@ https://discuss.huggingface.co/t/i-want-to-build-a-pre-trained-bert-model-using-
 
 ### How to train BERT paper
 https://books.google.co.uk/books?hl=en&lr=&id=CvsWEAAAQBAJ&oi=fnd&pg=PP1&dq=how+to+train+BERT&ots=3HlCt4rf46&sig=MQHkWvXNGrfonME61YGRDftJ2AE&redir_esc=y#v=onepage&q=how%20to%20train%20BERT&f=false
+
+###Mitigating Bias in AI
+https://academic.oup.com/bjr/article/96/1150/20230023/7498925
