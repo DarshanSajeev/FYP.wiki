@@ -21,7 +21,7 @@ https://ieeexplore.ieee.org/document/9919543
 ### Chatbots for digital health
 https://app.dimensions.ai/details/publication/pub.1166332248?search_mode=content&search_text=chatbot&search_type=kws&search_field=full_search&order=relevance
 
-###GPT-4 vs Bard in Addressing Common Ophthalmic Complaints
+### GPT-4 vs Bard in Addressing Common Ophthalmic Complaints
 https://app.dimensions.ai/details/publication/pub.1168322184?search_mode=content&search_text=chatbot%20triage&search_type=kws&search_field=full_search&order=relevance
 
 ### Reduce the medical burden: An automatic medical triage system using text classification BERT based on Transformer structure
@@ -54,11 +54,11 @@ https://discuss.huggingface.co/t/i-want-to-build-a-pre-trained-bert-model-using-
 ### How to train BERT paper
 https://books.google.co.uk/books?hl=en&lr=&id=CvsWEAAAQBAJ&oi=fnd&pg=PP1&dq=how+to+train+BERT&ots=3HlCt4rf46&sig=MQHkWvXNGrfonME61YGRDftJ2AE&redir_esc=y#v=onepage&q=how%20to%20train%20BERT&f=false
 
-###Mitigating Bias in AI
+### Mitigating Bias in AI
 https://academic.oup.com/bjr/article/96/1150/20230023/7498925
 
-###ChatGPT in Medice (chatbot)
+### ChatGPT in Medice (chatbot)
 https://www.nejm.org/doi/full/10.1056/NEJMsr2214184
 
-###BERTapplications in natural language processing: a review
+### BERTapplications in natural language processing: a review
 https://link.springer.com/article/10.1007/s10462-025-11162-5
