@@ -59,3 +59,6 @@ https://academic.oup.com/bjr/article/96/1150/20230023/7498925
 
 ###ChatGPT in Medice (chatbot)
 https://www.nejm.org/doi/full/10.1056/NEJMsr2214184
+
+###BERTapplications in natural language processing: a review
+https://link.springer.com/article/10.1007/s10462-025-11162-5
