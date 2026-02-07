@@ -56,3 +56,6 @@ https://books.google.co.uk/books?hl=en&lr=&id=CvsWEAAAQBAJ&oi=fnd&pg=PP1&dq=how+
 
 ###Mitigating Bias in AI
 https://academic.oup.com/bjr/article/96/1150/20230023/7498925
+
+###ChatGPT in Medice (chatbot)
+https://www.nejm.org/doi/full/10.1056/NEJMsr2214184
