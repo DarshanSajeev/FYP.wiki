@@ -71,3 +71,6 @@ https://huggingface.co/blog/modernbert
 
 ### Med-PaLLM
 https://sites.research.google/gr/med-palm/
+
+### BioMedGPT
+https://ieeexplore.ieee.org/abstract/document/10767279
