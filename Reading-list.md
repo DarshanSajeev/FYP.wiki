@@ -80,3 +80,6 @@ https://link.springer.com/article/10.1007/s12525-023-00680-1
 
 ### PubMedBERT
 https://huggingface.co/NeuML/pubmedbert-base-embeddings
+
+### Tokenizers
+https://huggingface.co/docs/transformers/en/main_classes/tokenizer#transformers.PythonBackend
