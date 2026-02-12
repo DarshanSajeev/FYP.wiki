@@ -77,3 +77,6 @@ https://ieeexplore.ieee.org/abstract/document/10767279
 
 ### Generative artificial intelligence
 https://link.springer.com/article/10.1007/s12525-023-00680-1
+
+### PubMedBERT
+https://huggingface.co/NeuML/pubmedbert-base-embeddings
