@@ -83,3 +83,6 @@ https://huggingface.co/NeuML/pubmedbert-base-embeddings
 
 ### Tokenizers
 https://huggingface.co/docs/transformers/en/main_classes/tokenizer#transformers.PythonBackend
+
+### Datasets for NLP training
+https://huggingface.co/collections/mkurman/medical-pre-training-datasets
