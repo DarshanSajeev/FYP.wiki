@@ -86,3 +86,6 @@ https://huggingface.co/docs/transformers/en/main_classes/tokenizer#transformers.
 
 ### Datasets for NLP training
 https://huggingface.co/collections/mkurman/medical-pre-training-datasets
+
+###
+https://www.triagenet.net/classroom/course/view.php?id=1173
