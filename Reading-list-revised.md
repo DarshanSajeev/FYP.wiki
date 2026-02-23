@@ -24,8 +24,8 @@ https://app.dimensions.ai/details/publication/pub.1168322184?search_mode=content
 
 ### 7. Reduce the medical burden: An automatic medical triage system using text classification BERT based on Transformer structure
 https://ieeexplore.ieee.org/document/9696145
-Github of data in json:
-https://github.com/LasseRegin/medical-question-answer-data/blob/master/ehealthforumQAs.json
+> Github of data in json
+> > https://github.com/LasseRegin/medical-question-answer-data/blob/master/ehealthforumQAs.json
 
 ### 8. Alleviating the medical strain: a triage method via cross-domain text classification
 https://pmc.ncbi.nlm.nih.gov/articles/PMC11688176/
