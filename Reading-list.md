@@ -93,3 +93,6 @@ https://www.triagenet.net/classroom/course/view.php?id=1173
 
 ### AI China triage#
 https://www.sciencedirect.com/science/article/pii/S0738399123004573
+
+### Role of AI in triage
+https://www.sciencedirect.com/science/article/pii/S0964339725001193
