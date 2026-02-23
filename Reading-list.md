@@ -89,3 +89,4 @@ https://huggingface.co/collections/mkurman/medical-pre-training-datasets
 
 ###
 https://www.triagenet.net/classroom/course/view.php?id=1173
+24 hrs in A&E
