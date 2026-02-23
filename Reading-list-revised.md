@@ -93,3 +93,9 @@ https://www.sciencedirect.com/science/article/pii/S0738399123004573
 
 ### 29. Role of AI in triage
 https://www.sciencedirect.com/science/article/pii/S0964339725001193
+
+### 30. Scarborough Hospital introduces DAISY, the robot-assisted triage system
+https://www.yorkhospitals.nhs.uk/news-amp-media/latest-news/scarborough-hospital-introduces-daisy-the-robot-assisted-triage-system/
+
+### 31. KATE
+https://mednition.com/kate-artificial-intelligence-designed-for-clinicians-by-clinicians/
