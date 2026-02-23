@@ -99,3 +99,6 @@ https://www.yorkhospitals.nhs.uk/news-amp-media/latest-news/scarborough-hospital
 
 ### 31. KATE
 https://mednition.com/kate-artificial-intelligence-designed-for-clinicians-by-clinicians/
+
+### 32. AI triage preference
+https://www.sciencedirect.com/science/article/pii/S0738399123004573#sec0005
