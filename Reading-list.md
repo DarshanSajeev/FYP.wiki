@@ -101,3 +101,6 @@ https://www.yorkhospitals.nhs.uk/news-amp-media/latest-news/scarborough-hospital
 
 ### KATE
 https://mednition.com/kate-artificial-intelligence-designed-for-clinicians-by-clinicians/
+
+### List of departments
+https://www.leedsth.nhs.uk/hospitals/leeds-general-infirmary/departments/
