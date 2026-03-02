@@ -104,3 +104,6 @@ https://mednition.com/kate-artificial-intelligence-designed-for-clinicians-by-cl
 
 ### List of departments
 https://www.leedsth.nhs.uk/hospitals/leeds-general-infirmary/departments/
+
+### BERT info
+https://arxiv.org/abs/1810.04805
