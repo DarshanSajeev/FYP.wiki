@@ -4,3 +4,4 @@ Find new data sets, test on dialysis with mum, Make web app. Email others on the
 Try find a list of triage questions
 Test on chatbot
 Adil integration
+How 999 and 111 calls work
